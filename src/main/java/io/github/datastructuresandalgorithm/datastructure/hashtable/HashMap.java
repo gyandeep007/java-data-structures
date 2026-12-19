@@ -132,6 +132,10 @@ public class HashMap {
     public boolean isEmpty(){
         return size == 0;
     }
+    public void clear() {
+        buckets = new Node[buckets.length];
+        size = 0;
+    }
 
 
     private static class  Node {
